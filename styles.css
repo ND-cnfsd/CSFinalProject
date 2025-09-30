@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(170, 170, 170);
+}
+p {
+    font-size:x-large;
+}
+table, th, td{
+    border: 2px solid black;
+    border-collapse: collapse;
+    background-color:lightgray;
+}   
+#header {
+    position: sticky;
+    top: 0;
+    padding: 5px;
+    background-color: rgb(59, 59, 59);
+    border: solid gray;
+    height: 150px;
+}
+#logo {
+    width: 150px;
+    height: 150px;
+    position:absolute;
+    left: 0;
+    top: 0;
+}
+.navbtns {
+    font-size: x-large;
+    text-align: center;
+    color: white;
+    background-color: rgb(0, 0, 0);
+    width: 10%;
+    padding: 10px;
+    margin: 50px;
+    border-radius: 5px;
+    float: left;
+}
+#navbtn1 {
+    margin-left: 20%;
+}
+/* Homepage css */
+#title {
+    clear: left;
+    text-align: center;
+    padding: 100px;
+    background-image: url(../media/Bangui_Bay_Wind_Farm.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center 90%;
+}
+#background {
+    width: 58%;
+    float: right;
+    margin-left: 5%;
+    margin-right: 2%;
+    text-align: justify;
+}
+#statistics {
+    text-align: center;
+}
+table {
+    margin-left: 50px;
+    margin-top: 10px;
+}
+#statisticsimg {
+    width: 550px;
+    height: 300px;
+    margin-top: 20px;
+}
+#inthePhilippines {
+    clear: both;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+#solarprojectimg {
+    float: left;
+    float: left;
+    margin-left: 50px;
+    width: 50%;
+}
+#imgsrc {
+    font-size: small;
+}
+#greenerfuture {
+    float: right;
+    width: 40%;
+    margin-right: 7%;
+    margin-top: 2%;
+}
+#part1 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+#part2 {
+    clear: both;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+#references {
+    clear: both;
+}
+/* About Us css */
+#team {
+    clear: left;    
+    margin-left: 10%;
+    margin-right: 10%;
+}
+#teamtitle {
+    text-align: center;
+}
+#authortitle {
+    text-align: center;
+    font-size: 2vw;
+}
+#author {
+    margin-left: 10%;
+    margin-right: 10%;
+}
+#authorimg {
+    float: left;
+    width: 400px;
+    height: 300px;
+    margin-right: 20px;
+}
+#aboutauthor {
+    text-align: justify;
+}
+#link {
+    clear: both;
+    margin-left: 10%;
+}
+#contact {
+    clear: both;
+    margin-left: 10%;
+}
